@@ -1,0 +1,6 @@
+@SolidPrinciples.API_HostAddress = http://localhost:5011
+
+GET {{SolidPrinciples.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
